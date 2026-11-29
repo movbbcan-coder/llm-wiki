@@ -146,3 +146,13 @@ Yerel kurulum/testler hazır; kullanıcı kararıyla yalnız Codex. Sağlayıcı
 - Durum: kullanıcı sözleşmesi ve kabul kapıları hazır; kurulum başlamadı.
 - Devam koşulu: mevcut hotspot deneyi sonuç kontrolü, ekran kapalı iki cihaz bağlantı kapısı; taze /root/oto oturumu.
 - SSOT: /root/oto/docs/DEVIR_TELEFON_KOPRUSU_20261106.md
+
+## 2026-11-29 — P2P (ANAYAPI F6) kalanları
+- **F6.6 hız sınırı (10006) kararı:** ortak önbellekten sonra ~34/gün (önce 56–97). **Devam koşulu:**
+  2026-11-30 04:53'ten sonra 24 sa sayımı → hâlâ >30/gün ise `BYBIT_ONLINE_CACHE_SN` 45→90 (KILAVUZ K-005).
+- ~~Restart bekliyor~~ → 2026-11-29 19:28 restart yapıldı, stok öngörüsü canlı.
+- **Twilio deneme hesabı:** mevcut hesap eski tip, aktif (3,31 $ ≈ 11 arama; <4 aramada uyarı). Yeni hesap
+  açılırsa 30 gün/75 dk sınırı var (KILAVUZ K-012) — 30. günden önce yenile/yükselt.
+- **MacroDroid ters bekçi:** `/pending` + `/hb_sagligi` hiç kurulmamış → `/root/SONRA.md` (kullanıcı: "en sona").
+- **Git:** depo yerel; gerçek IBAN'lar test/belgelerde → uzak depoya göndermeden önce temizlik (CHG-021).
+- **Bilinçli ertelenen borç:** 154 eski ölü import (cırcırla büyüyemez), 3 import döngüsü, callback.py ~1130 satır.
